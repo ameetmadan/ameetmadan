@@ -39,3 +39,5 @@ test("replaces only the marked region", () => {
 test("fails loudly when markers are missing", () => {
   assert.throws(() => replaceBetweenMarkers("no markers", "x"), /missing/);
 });
+
+assert.fail("Temporary CI failure-propagation probe for #5");
